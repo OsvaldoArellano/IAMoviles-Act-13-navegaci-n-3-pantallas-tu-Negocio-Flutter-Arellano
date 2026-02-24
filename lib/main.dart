@@ -87,8 +87,22 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
     );
   }
 }
-
-
+ # rutas nombradas
+ @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      title: 'Navegación Arellano',
+      theme: ThemeData(useMaterial3: true), // Activa el diseño moderno
+      initialRoute: '/',
+      routes: {
+        '/': (context) => const PaginaUno(),
+        '/segunda': (context) => const PaginaDos(),
+        '/tercera': (context) => const PaginaTres(),
+      },
+    );
+  }
+}
 
 
 
